@@ -1,0 +1,36 @@
+# Zobaerio Technologies Limited
+
+> An International Technology & Engineering Company. Building a smarter, brighter future with Artificial Intelligence, Software Innovation and Engineering Excellence.
+
+- Website: https://zobaerio.github.io/zobaerio-Technologies-Limited/
+- Founder & Managing Director: MD Zobaer Hasan
+- Founder portfolio: https://zobaerio.vercel.app
+- Business website: https://zobaer.pro.bd
+- Location: Satkhira, Khulna, Bangladesh
+- Contact: zobaerhasan431@gmail.com · WhatsApp +880 1623-334842
+- Social: GitHub https://github.com/zobaerio · LinkedIn https://linkedin.com/in/zobaerio · Facebook https://facebook.com/zobaerio · YouTube https://youtube.com/@zobaerio
+
+Mission: To develop intelligent technologies, innovative software, and engineering solutions that solve real-world problems and improve people's lives.
+
+Vision: To become an internationally recognized technology and engineering company through innovation, research, artificial intelligence, and advanced digital solutions.
+
+Focus areas: Artificial Intelligence, Software Development, Engineering Technology, Construction Technology, Educational Technology, Digital Innovation, Smart City Solutions, Research & Development.
+
+## Products
+
+- CivilOS AI — AI Civil Engineering OS (Live) — flagship AI-powered civil engineering platform: estimation, quantity surveying, BOQ generation, rate analysis, building design, floor plan generation, 3D design, CAD, surveying, site management, tender checking, bid preparation, analytics, AI office writer. https://civilosai.pro.bd · Details: https://zobaerio.github.io/zobaerio-Technologies-Limited/product.html?id=civilos-ai
+- ORVIX AI — Your Autonomous AI Agent (In Development) — autonomous AI assistant project: autonomous agents, intelligent task execution, AI model integration, workflow automation, voice interaction. https://github.com/zobaerio/orvixai · Details: https://zobaerio.github.io/zobaerio-Technologies-Limited/product.html?id=orvix-ai
+- NEXORA AI — Next-Gen AI Platform (Upcoming, planned concept, not launched) · Details: https://zobaerio.github.io/zobaerio-Technologies-Limited/product.html?id=nexora-ai
+- SARA AI — Smart AI Assistant (Upcoming, planned concept, not launched) · Details: https://zobaerio.github.io/zobaerio-Technologies-Limited/product.html?id=sara-ai
+- Smart Khulna — Smart City, Smart Bangladesh (Live) — digital smart-city initiative for Khulna Division: regional information, district-based information, smart city concepts, digital public services. https://smartkhulna.vercel.app · Details: https://zobaerio.github.io/zobaerio-Technologies-Limited/product.html?id=smart-khulna
+- Zobaer Tools — Powerful Developer Tools (Live) — collection of digital utilities, developer tools and productivity solutions. https://zobaer.pro.bd · Details: https://zobaerio.github.io/zobaerio-Technologies-Limited/product.html?id=zobaer-tools
+- Karigori Expert — Educational Technology (In Development) — technical and vocational education platform: technical learning, civil engineering education, online courses, skill development. Details: https://zobaerio.github.io/zobaerio-Technologies-Limited/product.html?id=karigori-expert
+- Leo Bloom — Animation & Digital Media (In Development) — 3D animated children's entertainment with the character universe of Leo, Mia, Max, Lily and Benny Bloom. Details: https://zobaerio.github.io/zobaerio-Technologies-Limited/product.html?id=leo-bloom
+
+## Business Divisions
+
+Zobaerio AI · Zobaerio Software · Zobaerio Engineering · Zobaerio Construction · Zobaerio Digital · Zobaerio Research · Zobaerio Academy — the company's business divisions and service areas.
+
+## News & Insights
+
+Company news, product announcements, AI innovations and engineering insights: https://zobaerio.github.io/zobaerio-Technologies-Limited/news.html

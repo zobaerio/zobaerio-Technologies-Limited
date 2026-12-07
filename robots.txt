@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zobaerio.github.io/zobaerio-Technologies-Limited/sitemap.xml
