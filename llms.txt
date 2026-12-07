@@ -16,16 +16,31 @@ Vision: To become an internationally recognized technology and engineering compa
 
 Focus areas: Artificial Intelligence, Software Development, Engineering Technology, Construction Technology, Educational Technology, Digital Innovation, Smart City Solutions, Research & Development.
 
-## Products
+## Products — The Innovation Ecosystem (14 projects, 5 categories)
 
+### AI & Engineering
 - CivilOS AI — AI Civil Engineering OS (Live) — flagship AI-powered civil engineering platform: estimation, quantity surveying, BOQ generation, rate analysis, building design, floor plan generation, 3D design, CAD, surveying, site management, tender checking, bid preparation, analytics, AI office writer. https://civilosai.pro.bd · Details: https://zobaerio.github.io/zobaerio-Technologies-Limited/product.html?id=civilos-ai
-- ORVIX AI — Your Autonomous AI Agent (In Development) — autonomous AI assistant project: autonomous agents, intelligent task execution, AI model integration, workflow automation, voice interaction. https://github.com/zobaerio/orvixai · Details: https://zobaerio.github.io/zobaerio-Technologies-Limited/product.html?id=orvix-ai
+- ORVIX AI — Your Autonomous AI Agent (In Development) — autonomous AI assistant and intelligent agent platform: autonomous agents, intelligent task execution, AI model integration, workflow automation, voice interaction. https://github.com/zobaerio/orvixai · Details: https://zobaerio.github.io/zobaerio-Technologies-Limited/product.html?id=orvix-ai
+- SARA AI — Smart AI Assistant (Live) — personal AI operating assistant with voice interaction and intelligent assistance. https://saraai-gf.vercel.app · Details: https://zobaerio.github.io/zobaerio-Technologies-Limited/product.html?id=sara-ai
 - NEXORA AI — Next-Gen AI Platform (Upcoming, planned concept, not launched) · Details: https://zobaerio.github.io/zobaerio-Technologies-Limited/product.html?id=nexora-ai
-- SARA AI — Smart AI Assistant (Upcoming, planned concept, not launched) · Details: https://zobaerio.github.io/zobaerio-Technologies-Limited/product.html?id=sara-ai
-- Smart Khulna — Smart City, Smart Bangladesh (Live) — digital smart-city initiative for Khulna Division: regional information, district-based information, smart city concepts, digital public services. https://smartkhulna.vercel.app · Details: https://zobaerio.github.io/zobaerio-Technologies-Limited/product.html?id=smart-khulna
+
+### Digital Platforms
+- Smart Khulna — Smart City, Smart Bangladesh (Live) — smart city and digital information platform for the ten districts of Khulna Division: regional information, district-based information, smart city concepts, digital public services. https://smartkhulna.vercel.app · Details: https://zobaerio.github.io/zobaerio-Technologies-Limited/product.html?id=smart-khulna
+- Mega Multi Shop — Multi-Category Online Shopping (Live) — multi-category e-commerce and online shopping platform with a reseller marketplace. https://megamultishop.vercel.app · Details: https://zobaerio.github.io/zobaerio-Technologies-Limited/product.html?id=mega-multi-shop
+- Karigori Expert — Technical & Vocational Education (In Development) — technical and vocational education platform for diploma engineering students. https://github.com/zobaerio/Karigori-Expert · Details: https://zobaerio.github.io/zobaerio-Technologies-Limited/product.html?id=karigori-expert
+
+### Creative & Gaming
+- Tanis Game — Interactive 3D Tennis Arcade Game (In Development). https://github.com/zobaerio/Tanis-Game · Details: https://zobaerio.github.io/zobaerio-Technologies-Limited/product.html?id=tanis-game
+- Leo Bloom — 3D Animated Children's Entertainment (In Development) — 3D animated children's entertainment and storytelling with the character universe of Leo, Mia, Max, Lily and Benny Bloom. Details: https://zobaerio.github.io/zobaerio-Technologies-Limited/product.html?id=leo-bloom
+- Zobvia — AI Video Editing & Motion Graphics (In Development) — AI-powered video editing and motion graphics tool. https://github.com/zobaerio/zobvia · Details: https://zobaerio.github.io/zobaerio-Technologies-Limited/product.html?id=zobvia
+
+### Developer & Engineering Tools
 - Zobaer Tools — Powerful Developer Tools (Live) — collection of digital utilities, developer tools and productivity solutions. https://zobaer.pro.bd · Details: https://zobaerio.github.io/zobaerio-Technologies-Limited/product.html?id=zobaer-tools
-- Karigori Expert — Educational Technology (In Development) — technical and vocational education platform: technical learning, civil engineering education, online courses, skill development. Details: https://zobaerio.github.io/zobaerio-Technologies-Limited/product.html?id=karigori-expert
-- Leo Bloom — Animation & Digital Media (In Development) — 3D animated children's entertainment with the character universe of Leo, Mia, Max, Lily and Benny Bloom. Details: https://zobaerio.github.io/zobaerio-Technologies-Limited/product.html?id=leo-bloom
+- FreeVoice — Voice Generation Technology (Experimental) — voice generation and voice technology development research. Details: https://zobaerio.github.io/zobaerio-Technologies-Limited/product.html?id=freevoice
+- ACAD — CAD & Engineering Drawing (In Development) — computer-aided design and engineering drawing project. https://github.com/zobaerio/ACAD · Details: https://zobaerio.github.io/zobaerio-Technologies-Limited/product.html?id=acad
+
+### Community & Digital Initiatives
+- SGPI-Sibir — Community & Local Services Platform (Live) — digital information, local services and community platform for Satkhira Sibir / Satkhira Government Polytechnic Institute community. https://sgpi-sibir.vercel.app · Details: https://zobaerio.github.io/zobaerio-Technologies-Limited/product.html?id=sgpi-sibir
 
 ## Business Divisions
 

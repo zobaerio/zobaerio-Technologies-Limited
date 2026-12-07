@@ -229,6 +229,9 @@ h1, h2, h3, h4 { font-family: var(--font-display); line-height: 1.15; letter-spa
 }
 .card-body h3 { font-size: 1.13rem; }
 .card-tagline { color: var(--muted); font-size: 0.9rem; }
+.card-cat { display: block; margin-top: 5px; font-size: 0.7rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--sky); font-weight: 600; }
+.eco-card .card-cat { margin: 2px 0 8px; }
+#eco-filters { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin: 4px 0 32px; }
 .card-arrow {
   position: absolute; right: 16px; bottom: 16px; width: 38px; height: 38px; border-radius: 50%;
   display: grid; place-items: center; color: #fff; font-size: 1rem;

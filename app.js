@@ -163,6 +163,7 @@
         '<span class="card-body">' +
           '<span class="card-title-row"><span class="logo-chip">' + esc(p.monogram) + "</span><h3>" + esc(p.name) + "</h3></span>" +
           '<span class="card-tagline">' + esc(p.tagline) + "</span>" +
+          '<span class="card-cat">' + esc(p.category) + "</span>" +
         "</span>" +
         '<span class="card-arrow" aria-hidden="true">→</span>' +
       "</a>"
@@ -171,11 +172,12 @@
   function ecoCard(p, delay) {
     var chips = p.features.slice(0, 6).map(function (f) { return "<li>" + esc(f) + "</li>"; }).join("");
     var links = '<a class="text-link" href="product.html?id=' + esc(p.id) + '">Explore Product →</a>';
-    if (p.url) links += '<a class="text-link" href="' + esc(p.url) + '" target="_blank" rel="noopener noreferrer">Official Website ↗</a>';
+    if (p.url) links += '<a class="text-link" href="' + esc(p.url) + '" target="_blank" rel="noopener noreferrer">' + esc(p.linkLabel || "Official Website") + " ↗</a>";
     return (
       '<article class="eco-card glass reveal" style="' + gradStyle(p) + (delay ? ";--d:" + delay + "s" : "") + '">' +
         '<span class="card-title-row"><span class="logo-chip">' + esc(p.monogram) + "</span><h3>" + esc(p.name) + "</h3>" +
         '<span class="status-badge ' + statusClass(p.status) + '" style="position:static;margin-left:auto">' + esc(p.status) + "</span></span>" +
+        '<span class="card-cat">' + esc(p.category) + "</span>" +
         '<p class="positioning">' + esc(p.positioning) + "</p>" +
         '<p class="desc">' + esc(p.description) + "</p>" +
         '<ul class="chip-list">' + chips + "</ul>" +
@@ -210,8 +212,30 @@
       .map(function (p, i) { return productCard(p, (i % 6) * 0.06); }).join("");
 
     var eco = $("#ecosystem-grid");
-    if (eco) eco.innerHTML = D.products.filter(function (p) { return p.ecosystem; })
-      .map(function (p, i) { return ecoCard(p, (i % 2) * 0.08); }).join("");
+    if (eco) {
+      var ecoList = D.products.filter(function (p) { return p.ecosystem; });
+      var ecoCats = [];
+      ecoList.forEach(function (p) { if (ecoCats.indexOf(p.category) === -1) ecoCats.push(p.category); });
+      var ecoWrap = $("#eco-filters");
+      function renderEco(cat) {
+        eco.innerHTML = ecoList.filter(function (p) { return cat === "All" || p.category === cat; })
+          .map(function (p, i) { return ecoCard(p, (i % 2) * 0.08); }).join("");
+        watchReveals();
+      }
+      if (ecoWrap) {
+        ecoWrap.innerHTML = ["All"].concat(ecoCats).map(function (v) {
+          return '<button type="button" class="chip-btn' + (v === "All" ? " active" : "") + '" data-value="' + esc(v) + '">' + esc(v) + "</button>";
+        }).join("");
+        $all(".chip-btn", ecoWrap).forEach(function (b) {
+          b.addEventListener("click", function () {
+            $all(".chip-btn", ecoWrap).forEach(function (x) { x.classList.remove("active"); });
+            b.classList.add("active");
+            renderEco(b.getAttribute("data-value"));
+          });
+        });
+      }
+      renderEco("All");
+    }
 
     var up = $("#upcoming-grid");
     if (up) up.innerHTML = D.products.filter(function (p) { return p.status === "Upcoming"; })
@@ -315,7 +339,7 @@
     if (metaDesc) metaDesc.setAttribute("content", p.name + " — " + p.tagline + ". " + p.description);
     var features = p.features.map(function (f) { return "<li>" + esc(f) + "</li>"; }).join("");
     var siteBtn = p.url
-      ? '<a class="btn btn-primary" href="' + esc(p.url) + '" target="_blank" rel="noopener noreferrer">Visit Official Website ↗</a>'
+      ? '<a class="btn btn-primary" href="' + esc(p.url) + '" target="_blank" rel="noopener noreferrer">' + (p.linkLabel === "View on GitHub" ? "View on GitHub ↗" : "Visit Official Website ↗") + "</a>"
       : "";
     var upcomingNote = p.status === "Upcoming"
       ? '<p class="form-note" style="font-size:0.92rem">This is a planned product concept from Zobaerio Technologies Limited. It has not launched yet — follow our News &amp; Insights for development updates.</p>'
