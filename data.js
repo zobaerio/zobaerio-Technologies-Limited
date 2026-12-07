@@ -1,6 +1,6 @@
 // Interim content management — edit here to update the site; full admin dashboard is Phase 2.
 // All pages render their content from this single SITE_DATA object.
-const SITE_DATA = {
+window.SITE_DATA = {
   company: {
     name: "Zobaerio Technologies Limited",
     brand: "Zobaerio",
